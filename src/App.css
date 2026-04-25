@@ -1,0 +1,15 @@
+.App-logo {
+  height: 120px;  /* Ajusta según tu logo */
+  pointer-events: none;  /* Evita clics accidentales */
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;  /* Opcional: rotación */
+  }
+}
+.Footer .nav-link:hover {
+  color: var(--bs-warning) !important;
+  transform: translateY(-1px);
+  transition: all 0.2s ease;
+}
